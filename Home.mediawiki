@@ -56,6 +56,7 @@ W3C این سند را فقط تحت شرایط مجوز نرم‌افزار و 
 فهرست مطالب
 
 1. مقدمه
+
 2. مجوزها
 3. انطباق
 4. وابستگی ها
@@ -182,18 +183,22 @@ Web Telephony API به برنامه ها اجازه می دهد تا تعامل 
 برای مدیریت تماس‌های تلفنی، یک کنترل‌کننده وضعیت تماس باید تعریف شود، که اقدامات مربوط به حالت‌های تماس را تعریف می‌کند، معمولاً عناصر رابط کاربر را به‌روزرسانی می‌کند که تعامل با تماس را ممکن می‌سازد، مطابق آنچه ورودی کاربر در حالت‌های تماس مختلف نیاز دارد. نمونه ای از برقراری و دریافت تماس تلفنی در زیر ارائه شده است.
 
 
-EXAMPLE 1: Dialing a call
-var number = '+1234567890';
-navigator.telephony.dial(number).then(
-  function(call) {
-    console.log("The call to " + number +
-      " is controlled by TelephonyCall object with id: " + call.callId);
-    console.log("Now hanging up...");
-    call.disconnect();
-  },
-  function (err) {
-    console.log("Error making the call: " + err.message);
-  });
+***
+
+`EXAMPLE 1: Dialing a call`
+`var number = '+1234567890';`
+`navigator.telephony.dial(number).then(`
+  `function(call) {`
+    `console.log("The call to " + number +`
+      `" is controlled by TelephonyCall object with id: " + call.callId);`
+    `console.log("Now hanging up...");`
+    `call.disconnect();`
+  `},`
+  `function (err) {`
+    `console.log("Error making the call: " + err.message);`
+  `});`
+
+***
 
 
 EXAMPLE 2: Monitoring received and dialed calls
